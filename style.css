@@ -1,0 +1,10 @@
+body{
+    background-color: #ffffff;
+}
+
+.btn-carrito{
+    margin-left:auto;
+    display:flex;
+    justify-content:flex-end;
+
+}
