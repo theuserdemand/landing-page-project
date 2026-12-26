@@ -1,10 +1,74 @@
-body{
-    background-color: #ffffff;
+body {
+  background-color: rgb(191, 34, 34);
+  background-image: url("images/tacovaya-bg-tile-transparente.png");
+  background-repeat: repeat;
+  background-size: 800px auto;
+}
+
+.sin-fondo{
+    background-image: url("images/banner-3.jpeg");
 }
 
 .btn-carrito{
     margin-left:auto;
     display:flex;
     justify-content:flex-end;
+
+}
+
+.menu-derecha{
+    margin-left:100px;
+    flex-shrink: 0;
+}
+
+.logo-banner{
+    width:250px;
+    height:auto;
+    max-width:100%;
+}
+
+.tabs.is-boxed a:hover {
+    background-color:rgb(225, 174, 5);
+    color:rgb(0, 0, 0);
+}
+
+.tabs.is-boxed a{
+    color:rgb(0, 0, 0);
+    width:100px;
+    font-size:20px;
+}
+
+.barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.banner {
+    height: 100vh;
+    background-image: url("images/banner-2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.tabs ul {
+    gap:30px;
+}
+
+.tabs li {
+    flex-shrink:0;
+}
+
+.tabs ul li {
+    flex: none;
+}
+
+.tabs ul li a {
+    min-width: max-content;
+    padding: left;
+    paddind: right;
 
 }
