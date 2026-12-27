@@ -1,65 +1,92 @@
-body {
-  background-color: rgb(191, 34, 34);
-  background-image: url("images/tacovaya-bg-tile-transparente.png");
-  background-repeat: repeat;
-  background-size: 800px auto;
-}
-
-.sin-fondo{
-    background-image: url("images/banner-3.jpeg");
-}
-
-.btn-carrito{
-    margin-left:auto;
-    display:flex;
-    justify-content:flex-end;
+.sin-fondo {
+    background-color: #fed18e;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
 
 }
 
-.menu-derecha{
-    margin-left:100px;
+html {
+    scroll-behavior: smooth;
+}
+
+.btn-carrito {
+    margin-left: auto;
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.menu-derecha {
+    margin-left: 100px;
     flex-shrink: 0;
 }
 
-.logo-banner{
-    width:250px;
-    height:auto;
-    max-width:100%;
+.portada {
+    position: sticky;
+    top: 0;
+    height: 60vh;
+    z-index: 1;
+
+}
+
+.logo-banner {
+    width: 230px;
+    height: auto;
+    max-width: 100%;
+}
+
+
+
+.inicio {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .tabs.is-boxed a:hover {
-    background-color:rgb(225, 174, 5);
-    color:rgb(0, 0, 0);
+    background-color: rgb(225, 174, 5);
+    color: rgb(0, 0, 0);
 }
 
-.tabs.is-boxed a{
-    color:rgb(0, 0, 0);
-    width:100px;
-    font-size:20px;
+.tabs.is-boxed a {
+    color: rgb(0, 0, 0);
+    width: 100px;
+    font-size: 20px;
 }
 
 .barra {
-    position: fixed;
-    top: 0;
-    left: 0;
+    flex-shrink: 0;
     width: 100%;
-    z-index: 20;
-    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 3;
+    background-color: #ffffff;
 }
 
 .banner {
-    height: 100vh;
-    background-image: url("images/banner-2.jpg");
-    background-size: cover;
-    background-position: center;
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    background-image: url("images/fechas-banner-2.jpeg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    background-color: #fed18e;
+}
+.contenido {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    background-image: url(images/tacovaya-bg-tile-transparente.png);
+    background-color: rgb(175, 167, 167);
 }
 
 .tabs ul {
-    gap:30px;
+    gap: 30px;
 }
 
 .tabs li {
-    flex-shrink:0;
+    flex-shrink: 0;
 }
 
 .tabs ul li {
@@ -69,6 +96,102 @@ body {
 .tabs ul li a {
     min-width: max-content;
     padding: left;
-    paddind: right;
+    padding: right;
+}
 
+.btn-agregar {
+    background-color: #ED6420;
+    color: white;
+}
+
+.menu-grid .image img {
+    object-fit: cover;
+}
+
+.carrusel-menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pista-menu {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.pista-menu > * {
+    flex: 0 0 25%;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.pista-menu .title {
+    color: #111827;
+}
+
+.flecha-menu {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ED6420;
+    color: white;
+    cursor: pointer;
+}
+
+.pista-menu {
+    overflow: hidden;
+    overflow-anchor: none;
+    scroll-snap-type: none;
+}
+
+.menu-2 .hero-body {
+    background-image: url(images/tacovaya-bg-tile-transparente.png);
+    background-color:  rgb(242, 12, 12);
+    background-size:900px;
+
+}
+
+.title-menu .title {
+    font-size: 48px;
+    text-align: center;
+    -webkit-text-stroke: 1px #000000;
+    paint-order: stroke fill;
+    text-shadow: black 5px 5px;
+}
+
+.menu-2 .hero.is-medium .hero-body {
+    padding-top: 2rem;
+}
+
+.cinta {
+    overflow: hidden;
+    background-color: #ED6420;
+    color: white;
+    padding: 12px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.cinta-pista {
+    display: flex;
+    width: max-content;
+    animation: correr 40s linear infinite;
+}
+
+.cinta-pista span {
+    white-space: nowrap;
+}
+
+@keyframes correr {
+    to { transform: translateX(-50%); }
+}
+
+.cinta:hover .cinta-pista {
+    animation-play-state: paused;
 }

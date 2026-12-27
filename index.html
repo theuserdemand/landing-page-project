@@ -1,9 +1,9 @@
-<!DOCTYPE>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tacovaya</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
     <link rel="stylesheet" href="style.css">
@@ -11,138 +11,335 @@
 </head>
 
 <body>
-    <header class="barra">
-        <section class="hero section sin-fondo">
-            <div class="is-flex is-align-items-center">
-                <button type="button" class="button is-ghost p-0 is-height:auto">
-                    <figure class="image is-128x128">
-                        <img class="is-rounded" src="images/tacovaya-trans.gif">
-                    </figure>
-                </button>
-                <span class>
-                    <img src="images/taco-vaya-tipo.png" alt="Tacovaya" class="logo-banner">
-                </span>
-                <div class="tabs is-boxed mb-0 menu-derecha">
-                    <ul>
-                        <li><a><b>Menu</b></a></li>
-                        <li><a><b>Reserva</b></a></li>
-                        <li><a><b>Promos</b></a></li>
-                        <li><a><b>Encuentranos</b></a></li>
-                        <li><a><b>Contacto</b></a></li>
-                    </ul>
+    <div class="inicio">
+        <header class="barra">
+            <section class="section sin-fondo py-3">
+                <div class="is-flex is-align-items-center">
+                    <button type="button" class="button is-ghost p-0" style="height: auto;">
+                        <figure class="image is-128x128">
+                            <img class="is-rounded" src="images/tacovaya-trans.gif" alt="Logo Tacovaya">
+                        </figure>
+                    </button>
+                    <div class="ml-3">
+                        <img src="images/taco-vaya-tipo.png" alt="Tacovaya" class="logo-banner">
+                    </div>
+                    <div class="tabs is-boxed mb-0 menu-derecha">
+                        <ul>
+                            <li><a href="#menu"><b>Menu</b></a></li>
+                            <li><a><b>Reserva</b></a></li>
+                            <li><a href="#promos"><b>Promos</b></a></li>
+                            <li><a><b>Encuentranos</b></a></li>
+                            <li><a><b>Contacto</b></a></li>
+                        </ul>
+                    </div>
+                    <button type="button" class="button is-ghost is-large btn-carrito" aria-label="Ver carrito">
+                        <span class="icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </span>
+                    </button>
                 </div>
-                <button type="button" class="button is-ghost button is-large btn-carrito" aria-label="Ver carrito">
-                    <span class="icon">
-                        <i class="fa-solid fa-cart-shopping"></i>
+            </section>
+        </header>
 
-                    </span>
-                </button>
+        <section class="banner">
         </section>
-        </div>
-    </header>
+    </div>
 
-    <section class="banner"></section>
-
-    <main>
+    <main class="contenido" id="promos">
         <section class="section">
-            <h1 class="title"><b>Los populares de la semana</b></h1>
-            <div class="columns is-mobile">
-            <div class="column is-3 is-flex">
-                <div class="card is-flex is-flex-direction-column">
-                    <div class="card-image">
-                        <figure class="image is-4by5">
-                            <img src="images/mega-quesadilla.jpg" alt="Mega quesadilla">
-                        </figure>
-                    </div>
-
-                    <div class="card-content is-flex-grow-1">
-                        <p class="title is-5">Mega Quesadilla</p>
-                        <p>Pastor doradito acompañado de queso derretido y aguacate todo digno de un rey</p>
-                        <p class="has-text-weight-bold mt-6">$125</p>
-                    </div>
-
-                    <footer class="card-footer p-3">
-                        <button type="button" class="button is-fullwidth btn-agregar">
-                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
-                            <span>Añadir al carrito</span>
-                        </button>
-                    </footer>
+            <div class="cinta">
+                <div class="cinta-pista">
+                    <span><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y BIRRIA* MIERCOLES: 4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115* DOMINGO: 1KG DE PASTOR + 1 COCA COLA DE 2LT X $225&nbsp;</b></span>
+                    <span aria-hidden="true"><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y BIRRIA* MIERCOLES: 4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115* DOMINGO: 1KG DE PASTOR + 1 COCA COLA DE 2LT X $225</b>&nbsp;</span>
                 </div>
             </div>
-            <div class="column is-3 is-flex">
-                <div class="card is-flex is-flex-direction-column">
-                    <div class="card-image">
-                        <figure class="image is-4by5">
-                            <img src="images/campechano.jpg" alt="Taco campechano">
-                        </figure>
-                    </div>
+            <div class="menu-grid"
+                style="display: grid; grid-template-columns: repeat(4, minmax(0, 450px)); justify-content: center; gap: 1px;">
+                <div class="column is-flex">
+                    <div class="card is-flex is-flex-direction-column">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="images/oferta-1.jpg" alt="Mega quesadilla">
+                            </figure>
+                        </div>
 
-                    <div class="card-content is-flex-grow-1">
-                        <p class="title is-5">Taco Campechano</p>
-                        <p>combina 2 o mas carnes, longaniza, chorizo y bistec, adicional de papas fritas y torillas hechas a mano</p>
-                        <p class="has-text-weight-bold mt-6">$35 c/u</p>
+                        <div class="card-content is-flex-grow-1">
+                            <p class="title is-5">Lunes de 3x2</p>
+                            <p>Tacos naturales de diezmillo,longaniza, pastor, suadero y birria</p>
+                            <p class="has-text-weight-bold mt-5">Valido los lunes de 13:00 pm a 12:00 pm</p>
+                        </div>
+
+                        <footer class="card-footer p-3">
+                            <button type="button" class="button is-fullwidth btn-agregar">
+                                <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                <span>Añadir al carrito</span>
+                            </button>
+                        </footer>
                     </div>
-                    <footer class="card-footer p-3">
-                        <button type="button" class="button is-fullwidth btn-agregar">
-                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
-                            <span>Añadir al carrito</span>
-                        </button>
-                    </footer>
                 </div>
-            </div>
-             <div class="column is-3 is-flex">
-                <div class="card is-flex is-flex-direction-column">
-                    <div class="card-image">
-                        <figure class="image is-4by5">
-                            <img src="images/birriamen.jpg" alt="Birriamen">
-                        </figure>
-                    </div>
+                <div class="column is-flex">
+                    <div class="card is-flex is-flex-direction-column">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="images/oferta-3.jpg" alt="Oferta miercoles">
+                            </figure>
+                        </div>
 
-                    <div class="card-content is-flex-grow-1">
-                        <p class="title is-5">Birriamen</p>
-                        <p>Consome de birria picosito, fideos de ramen, cebollines asados y unos taquitos de birria al lado</p>
-                        <p class="has-text-weight-bold mt-6">$150</p>
+                        <div class="card-content is-flex-grow-1">
+                            <p class="title is-5">4 tacos de pastor x $75</p>
+                            <p>4 tacos de pastor con todo, elige tu salsa favorita</p>
+                            <p class="has-text-weight-bold mt-6">$75</p>
+                        </div>
+                        <footer class="card-footer p-3">
+                            <button type="button" class="button is-fullwidth btn-agregar">
+                                <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                <span>Añadir al carrito</span>
+                            </button>
+                        </footer>
                     </div>
-
-                    <footer class="card-footer p-3">
-                        <button type="button" class="button is-fullwidth btn-agregar">
-                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
-                            <span>Añadir al carrito</span>
-                        </button>
-                    </footer>
                 </div>
-            </div>
-             <div class="column is-3 is-flex">
-                <div class="card is-flex is-flex-direction-column">
-                    <div class="card-image">
-                        <figure class="image is-4by5">
-                            <img src="images/la-difunta.jpg" alt="La difunta">
-                        </figure>
-                    </div>
+                <div class="column is-flex">
+                    <div class="card is-flex is-flex-direction-column">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="images/ofera-5.jpg" alt="oferta jueves">
+                            </figure>
+                        </div>
 
-                    <div class="card-content is-flex-grow-1">
-                        <p class="title is-5">La difunta</p>
-                        <p>Pan de muerto, alambre de diezmillo, frijolito con chicharron prensado, tocino y queso</p>
-                        <p class="has-text-weight-bold mt-6">$150</p>
-                    </div>
+                        <div class="card-content is-flex-grow-1">
+                            <p class="title is-5">Torta + refresco x $115</p>
+                            <p>Torta de pastor mas refresco de 600ml de tu preferencia</p>
+                            <p class="has-text-weight-bold mt-6">$115</p>
+                        </div>
 
-                    <footer class="card-footer p-3">
-                        <button type="button" class="button is-fullwidth btn-agregar">
-                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
-                            <span>Añadir al carrito</span>
-                        </button>
-                    </footer>
+                        <footer class="card-footer p-3">
+                            <button type="button" class="button is-fullwidth btn-agregar">
+                                <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                <span>Añadir al carrito</span>
+                            </button>
+                        </footer>
+                    </div>
                 </div>
-            </div>
-            
+                <div class="column is-flex">
+                    <div class="card is-flex is-flex-direction-column">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="images/oferta-4.jpg" alt="oferta domingos">
+                            </figure>
+                        </div>
+
+                        <div class="card-content is-flex-grow-1">
+                            <p class="title is-5">1kg de pastor + 1 Coca cola de 2lt</p>
+                            <p>Llevate 1 kilo de pastor mas 1 coca cola de 2lt para el bajon, valido solo los domingos
+                            </p>
+                            <p class="has-text-weight-bold mt-6">$225</p>
+                        </div>
+
+                        <footer class="card-footer p-3">
+                            <button type="button" class="button is-fullwidth btn-agregar">
+                                <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                <span>Añadir al carrito</span>
+                            </button>
+                        </footer>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <section class="Menu">
-            <div class
+        <section class="menu-2" id="menu">
+            <section class="hero is-medium is-link">
+                <div class="hero-body">
+                    <div class="title-menu">
+                        <p class="title">No te quedes con las ganas pa' checate el menu completo y date que te lo
+                            mereces mi rey</p>
+                    </div>
+                    <div class="carrusel-menu">
+                        <button type="button" class="flecha-menu" aria-label="Anterior"
+                            onclick="moverMenu(-1)">&#10094;</button>
+                        <div class="pista-menu" id="pistaMenu">
+                            <div class="column is-flex">
+                                <div class="card is-flex is-flex-direction-column">
+                                    <div class="card-image">
+                                        <figure class="image is-4by5">
+                                            <img src="images/mega-quesadilla.jpg" alt="Mega quesadilla">
+                                        </figure>
+                                    </div>
+
+                                    <div class="card-content is-flex-grow-1">
+                                        <p class="title is-5">Mega Quesadilla</p>
+                                        <p>Pastor doradito acompañado de queso derretido y aguacate todo digno de un rey
+                                        </p>
+                                        <p class="has-text-weight-bold mt-5">$125</p>
+                                    </div>
+
+                                    <footer class="card-footer p-3">
+                                        <button type="button" class="button is-fullwidth btn-agregar">
+                                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                            <span>Añadir al carrito</span>
+                                        </button>
+                                    </footer>
+                                </div>
+                            </div>
+                            <div class="column is-flex">
+                                <div class="card is-flex is-flex-direction-column">
+                                    <div class="card-image">
+                                        <figure class="image is-4by5">
+                                            <img src="images/campechano.jpg" alt="Taco campechano">
+                                        </figure>
+                                    </div>
+
+                                    <div class="card-content is-flex-grow-1">
+                                        <p class="title is-5">Taco Campechano</p>
+                                        <p>combina 2 o mas carnes, longaniza, chorizo y bistec, adicional de papas
+                                            fritas y torillas
+                                            hechas a mano</p>
+                                        <p class="has-text-weight-bold mt-6">$35 c/u</p>
+                                    </div>
+                                    <footer class="card-footer p-3">
+                                        <button type="button" class="button is-fullwidth btn-agregar">
+                                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                            <span>Añadir al carrito</span>
+                                        </button>
+                                    </footer>
+                                </div>
+                            </div>
+                            <div class="column is-flex">
+                                <div class="card is-flex is-flex-direction-column">
+                                    <div class="card-image">
+                                        <figure class="image is-4by5">
+                                            <img src="images/birriamen.jpg" alt="Birriamen">
+                                        </figure>
+                                    </div>
+
+                                    <div class="card-content is-flex-grow-1">
+                                        <p class="title is-5">Birriamen</p>
+                                        <p>Consome de birria picosito, fideos de ramen, cebollines asados y unos
+                                            taquitos de birria
+                                            al lado</p>
+                                        <p class="has-text-weight-bold mt-6">$150</p>
+                                    </div>
+
+                                    <footer class="card-footer p-3">
+                                        <button type="button" class="button is-fullwidth btn-agregar">
+                                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                            <span>Añadir al carrito</span>
+                                        </button>
+                                    </footer>
+                                </div>
+                            </div>
+                            <div class="column is-flex">
+                                <div class="card is-flex is-flex-direction-column">
+                                    <div class="card-image">
+                                        <figure class="image is-4by5">
+                                            <img src="images/la-difunta.jpg" alt="La difunta">
+                                        </figure>
+                                    </div>
+
+                                    <div class="card-content is-flex-grow-1">
+                                        <p class="title is-5">La difunta</p>
+                                        <p>Pan de muerto, alambre de diezmillo, frijolito con chicharron prensado,
+                                            tocino y queso
+                                        </p>
+                                        <p class="has-text-weight-bold mt-6">$150</p>
+                                    </div>
+
+                                    <footer class="card-footer p-3">
+                                        <button type="button" class="button is-fullwidth btn-agregar">
+                                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                            <span>Añadir al carrito</span>
+                                        </button>
+                                    </footer>
+                                </div>
+                            </div>
+
+                            <div class="column is-flex">
+                                <div class="card is-flex is-flex-direction-column">
+                                    <div class="card-image">
+                                        <figure class="image is-4by5">
+                                            <img src="images/burrote.jpg" alt="Burrote">
+                                        </figure>
+                                    </div>
+
+                                    <div class="card-content is-flex-grow-1">
+                                        <p class="title is-5">Burrote</p>
+                                        <p>Porque la hambre no anda en burro, y menos en un burrito.
+                                            por eso te traemos el burrote lleno de carnita asada, queso fundido,
+                                            frijoles y aguacate
+                                        </p>
+                                        <p class="has-text-weight-bold mt-6">$150</p>
+                                    </div>
+
+                                    <footer class="card-footer p-3">
+                                        <button type="button" class="button is-fullwidth btn-agregar">
+                                            <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                                            <span>Añadir al carrito</span>
+                                        </button>
+                                    </footer>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="button" class="flecha-menu" aria-label="Siguiente"
+                            onclick="moverMenu(1)">&#10095;</button>
+                    </div>
+
+
+                </div>
+
+                </div>
+            </section>
         </section>
     </main>
+    <script>
+        let moviendo = false;
 
+        function moverMenu(direccion) {
+            if (moviendo) return;
+            moviendo = true;
+
+            const pista = document.getElementById('pistaMenu');
+            const paso = pista.firstElementChild.offsetWidth;
+
+            if (direccion > 0) {
+                pista.scrollTo({ left: paso, behavior: 'smooth' });
+            } else {
+                pista.prepend(pista.lastElementChild);
+                pista.scrollLeft = paso;
+                pista.scrollTo({ left: 0, behavior: 'smooth' });
+            }
+
+            setTimeout(() => {
+                if (direccion > 0) {
+                    pista.append(pista.firstElementChild);
+                    pista.scrollLeft = 0;
+                }
+                moviendo = false;
+            }, 600);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+    enlace.addEventListener('click', evento => {
+        const destino = document.querySelector(enlace.getAttribute('href'));
+        if (!destino) return;
+        evento.preventDefault();
+
+        const inicio = window.scrollY;
+        const distancia = destino.getBoundingClientRect().top;
+        const duracion = 800;
+        let arranque = null;
+
+        function paso(tiempo) {
+            if (arranque === null) arranque = tiempo;
+            const avance = Math.min((tiempo - arranque) / duracion, 1);
+            const suave = 1 - Math.pow(1 - avance, 3);
+            window.scrollTo({ top: inicio + distancia * suave, behavior: 'instant' });
+            if (avance < 1) requestAnimationFrame(paso);
+        }
+
+        requestAnimationFrame(paso);
+    });
+});
+    </script>
 
 </body>
 
