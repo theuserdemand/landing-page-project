@@ -49,8 +49,12 @@
         <section class="section">
             <div class="cinta">
                 <div class="cinta-pista">
-                    <span><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y BIRRIA* MIERCOLES: 4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115* DOMINGO: 1KG DE PASTOR + 1 COCA COLA DE 2LT X $225&nbsp;</b></span>
-                    <span aria-hidden="true"><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y BIRRIA* MIERCOLES: 4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115* DOMINGO: 1KG DE PASTOR + 1 COCA COLA DE 2LT X $225</b>&nbsp;</span>
+                    <span><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y BIRRIA* MIERCOLES:
+                            4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115* DOMINGO: 1KG DE
+                            PASTOR + 1 COCA COLA DE 2LT X $225&nbsp;</b></span>
+                    <span aria-hidden="true"><b>LUNES: 3X2 EN TACOS NATURALES DE DIEZMILLO, LONGANIZA, PASTOR, SUADERO Y
+                            BIRRIA* MIERCOLES: 4 TACOS DE PASTOR X $75* JUEVES: 1 TORTA + 1 REFRESCO DE 600ML X $115*
+                            DOMINGO: 1KG DE PASTOR + 1 COCA COLA DE 2LT X $225</b>&nbsp;</span>
                 </div>
             </div>
             <div class="menu-grid"
@@ -151,8 +155,7 @@
             <section class="hero is-medium is-link">
                 <div class="hero-body">
                     <div class="title-menu">
-                        <p class="title">No te quedes con las ganas pa' checate el menu completo y date que te lo
-                            mereces mi rey</p>
+                        <p class="title"><b>El menu</b></p>
                     </div>
                     <div class="carrusel-menu">
                         <button type="button" class="flecha-menu" aria-label="Anterior"
@@ -290,6 +293,77 @@
             </section>
         </section>
     </main>
+    <section class="hero is-dark" id="encuentranos">
+        <div class="hero-body">
+            <h2 class="title">Encuéntranos</h2>
+            <p class="mb-4">Héroes de Puebla 671-A, esq. Simón Bolívar, Col. Zaragoza, Veracruz</p>
+
+            <div class="ubicacion">
+                <img src="images/local.jpg" alt="Local de Tacovaya">
+                <iframe src="https://www.google.com/maps?q=H%C3%A9roes+de+Puebla+671,+Zaragoza,+Veracruz&output=embed"
+                    title="Mapa de Tacovaya" loading="lazy" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero is-dark" id="eventos">
+        <div class="hero-body">
+            <div class="evento-grid">
+                <div class="evento-texto">
+                    <span class="tag is-black is-rounded is-medium mb-4">EVENTOS · Cotiza el tuyo</span>
+                    <h2 class="title is-1">Haz tu evento con Tacovaya</h2>
+                    <p class="subtitle">Llevamos el sabor de nuestros tacos a tu fiesta, dejanos tus datos y tu tipo de
+                        evento y nos nostros nos contactaremos para llevarle ese sabor que le falta a tu fiesta.</p>
+
+                    <div class="field">
+                        <label class="label">Nombre</label>
+                        <div class="control">
+                            <input class="input" type="text" placeholder="Nombre completo">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Apellidos</label>
+                        <div class="control">
+                            <input class="input" type="text" placeholder="Apellidos">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Email</label>
+                        <div class="control has-icons-left has-icons-right">
+                            <input class="input" type="email" placeholder="Email" value="hello@">
+                            <span class="icon is-small is-left">
+                                <i class="fas fa-envelope"></i>
+                            </span>
+
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Numero celular</label>
+                        <div class="control">
+                            <input class="input" type="number" placeholder="Numero celular">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Describenos tu evento</label>
+                        <div class="control">
+                            <textarea class="textarea" placeholder=""></textarea>
+                        </div>
+                    </div>
+
+                    <div class="field is-grouped">
+                        <div class="control">
+                            <button class="button is-link">Submit</button>
+                        </div>
+                    </div>
+
+                    <img src="images/evento-2.jpg" alt="Evento con Tacovaya" class="evento-foto">
+                </div>
+            </div>
+    </section>
     <script>
         let moviendo = false;
 
@@ -318,27 +392,27 @@
         }
 
         document.querySelectorAll('a[href^="#"]').forEach(enlace => {
-    enlace.addEventListener('click', evento => {
-        const destino = document.querySelector(enlace.getAttribute('href'));
-        if (!destino) return;
-        evento.preventDefault();
+            enlace.addEventListener('click', evento => {
+                const destino = document.querySelector(enlace.getAttribute('href'));
+                if (!destino) return;
+                evento.preventDefault();
 
-        const inicio = window.scrollY;
-        const distancia = destino.getBoundingClientRect().top;
-        const duracion = 800;
-        let arranque = null;
+                const inicio = window.scrollY;
+                const distancia = destino.getBoundingClientRect().top;
+                const duracion = 800;
+                let arranque = null;
 
-        function paso(tiempo) {
-            if (arranque === null) arranque = tiempo;
-            const avance = Math.min((tiempo - arranque) / duracion, 1);
-            const suave = 1 - Math.pow(1 - avance, 3);
-            window.scrollTo({ top: inicio + distancia * suave, behavior: 'instant' });
-            if (avance < 1) requestAnimationFrame(paso);
-        }
+                function paso(tiempo) {
+                    if (arranque === null) arranque = tiempo;
+                    const avance = Math.min((tiempo - arranque) / duracion, 1);
+                    const suave = 1 - Math.pow(1 - avance, 3);
+                    window.scrollTo({ top: inicio + distancia * suave, behavior: 'instant' });
+                    if (avance < 1) requestAnimationFrame(paso);
+                }
 
-        requestAnimationFrame(paso);
-    });
-});
+                requestAnimationFrame(paso);
+            });
+        });
     </script>
 
 </body>
